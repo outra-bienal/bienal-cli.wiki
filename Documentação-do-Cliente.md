@@ -78,3 +78,45 @@ print(image.google.crop_hint_annotation)
 print(image.google.safe_search_annotation)
 print(image.google.image_properties_annotation)
 ```
+
+### Azure Computer Vision
+
+Indireção para manipulação dos dados como [documentado na API do art-decoder](https://github.com/outra-bienal/bienal-art-analyser/wiki/Documenta%C3%A7%C3%A3o-da-API#azure-computer-vision).
+
+```python
+bienal = BienalClient()
+image = bienal.get_collection_image(col_id=11, image_id=741)  
+
+print(image.azure.faces)
+print(image.azure.tags)
+print(image.azure.adult)
+print(image.azure.color)
+print(image.azure.categories)
+print(image.azure.description)
+```
+
+### DeepAI
+
+Indireção para manipulação dos dados como [documentado na API do art-decoder](https://github.com/outra-bienal/bienal-art-analyser/wiki/Documenta%C3%A7%C3%A3o-da-API#deepai).
+
+```python
+bienal = BienalClient()
+image = bienal.get_collection_image(col_id=11, image_id=741)  
+
+print(image.deep_ai.dense_cap)
+```
+
+### Clarifai
+
+Indireção para manipulação dos dados como [documentado na API do art-decoder](https://github.com/outra-bienal/bienal-art-analyser/wiki/Documenta%C3%A7%C3%A3o-da-API#clarifai).
+
+```python
+bienal = BienalClient()
+image = bienal.get_collection_image(col_id=11, image_id=741)  
+
+print(image.clarifai.nsfw)
+print(image.clarifai.general)
+print(image.clarifai.moderation)
+print(image.clarifai.celebrities)
+print(image.clarifai.demographics)
+```
