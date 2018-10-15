@@ -1,6 +1,6 @@
 Abaixo aparesentaremos como utilizar o cliente Python para a comunicação com todos os endpoints e resultados das análises da API [bienal-art-analyser](https://github.com/outra-bienal/bienal-art-analyser/wiki/Documenta%C3%A7%C3%A3o-da-API).
 
-O cliente foi implementado em Python puro e, por conta disso, não possui nenhuma dependência com 
+O cliente foi implementado em Python puro e, por conta disso, não possui nenhuma dependência externa e funciona com o Python 2 e o 3. Todo o código necessário está no arquivo [`bienal.py`](https://github.com/outra-bienal/bienal-cli/blob/master/bienal.py).
 
 ## Listando as coleções
 
