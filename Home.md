@@ -1,1 +1,2 @@
-Welcome to the bienal-cli wiki!
+- [Documentação do Cliente](https://github.com/outra-bienal/bienal-cli/wiki/Documenta%C3%A7%C3%A3o-do-Cliente)
+- [Exemplos com Processing](https://github.com/outra-bienal/bienal-cli/wiki/Exemplos-com-Processing)
