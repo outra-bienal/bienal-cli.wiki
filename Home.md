@@ -1,2 +1,3 @@
 - [Documentação do Cliente](https://github.com/outra-bienal/bienal-cli/wiki/Documenta%C3%A7%C3%A3o-do-Cliente)
 - [Exemplos com Processing](https://github.com/outra-bienal/bienal-cli/wiki/Exemplos-com-Processing)
+- [Ideias e Possíveis interações](https://github.com/outra-bienal/bienal-cli/wiki/Ideias-e-poss%C3%ADveis-intera%C3%A7%C3%B5es)
