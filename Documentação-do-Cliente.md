@@ -106,6 +106,14 @@ image = bienal.get_collection_image(col_id=11, image_id=741)
 print(image.deep_ai.dense_cap)
 ```
 
+**DISCLAIMER**: A API do DeepAi modifica as proporções da imagem internamente e retorna os dados de posição de acordo com a proporção que eles aplicam (máximo de 800 pixels para altura ou largura). Para manipular as captions respeitando os tamanhos originais da imagem, existe uma função auxiliar que pode ser usada da seguinte maneira:
+
+```python
+from bienal import get_deep_ai_caption_position
+
+get_deep_ai_caption_position(img_width, img_height, caption)
+```
+
 ### Clarifai
 
 Indireção para manipulação dos dados como [documentado na API do art-decoder](https://github.com/outra-bienal/bienal-art-analyser/wiki/Documenta%C3%A7%C3%A3o-da-API#clarifai).
