@@ -26,3 +26,11 @@ A integração com a [API de DenseCap da DeepAi](https://github.com/outra-bienal
 
 
 Todo o código utilizado para gerar essa imagem está [nesta pasta](https://github.com/outra-bienal/bienal-cli-examples/tree/master/garoa_2).
+
+## Exemplo 3
+
+Esse exemplo **não é em Processing**, mas sim usando Python com outras libs. A integração com a [API de faces da IBM Visual Recognition](https://github.com/outra-bienal/bienal-art-analyser/wiki/Documenta%C3%A7%C3%A3o-da-API#ibm-visual-recognition) nos permitiu extrair todos os rostos de todas as nossas análises. O compilado com os rostos está [neste zip](https://github.com/outra-bienal/bienal-toolbox/raw/master/scripts/faces-extraction/faces.zip).
+
+![Exemplo 3](https://s3.amazonaws.com/bienal-internal-transfer/faces.png)
+
+Todo o código utilizado para fazer a extração está [nesta pasta](https://github.com/outra-bienal/bienal-toolbox/tree/master/scripts/faces-extraction).
